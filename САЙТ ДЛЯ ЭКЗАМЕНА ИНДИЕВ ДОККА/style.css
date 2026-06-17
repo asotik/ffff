@@ -1,0 +1,101 @@
+/* ========== style.css ========== */
+/* тут я попытался сделать красиво, но уже отдельно */
+
+body {
+    font-family: Arial, sans-serif; /* простой шрифт */
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4; /* цвет фона как бетон */
+    padding-bottom: 60px; /* чтобы футер не перекрывал контент */
+}
+
+header {
+    background-color: #333; /* тёмная шапка */
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+.container {
+    width: 80%;
+    margin: auto;
+    overflow: hidden; /* чтобы ничего не вылезало */
+}
+
+/* карточка товара */
+.product-card {
+    background: white;
+    border: 1px solid #ddd;
+    margin: 20px;
+    padding: 15px;
+    float: left; /* я знаю что флоаты это старый метод, но я пока так умею */
+    width: 250px;
+    text-align: center;
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.2); /* тенька */
+}
+
+/* стиль для картинок-заглушек */
+.product-image {
+    width: 200px;
+    height: 200px;
+    background-color: #eee; /* серый фон если фото нет */
+    margin: 0 auto 10px auto;
+    border: 1px dashed #aaa;
+    line-height: 200px; /* выравниваю текст по центру картинки */
+    color: #888;
+}
+
+/* стиль для настоящих картинок, если вставишь <img> */
+.product-image-real {
+    width: 200px;
+    height: 200px;
+    object-fit: cover; /* чтобы фото не растягивалось криво */
+    margin: 0 auto 10px auto;
+    border: 1px solid #ddd;
+}
+
+/* обертка для списка товаров */
+.products-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center; /* центрирую товары */
+}
+
+.price {
+    color: red;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.buy-button {
+    background-color: #4CAF50; /* зеленая кнопка */
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 10px 0;
+    cursor: pointer; /* чтобы рука появлялась */
+    border-radius: 5px; /* чуть скруглил углы */
+}
+
+.buy-button:hover {
+    background-color: #45a049; /* при наведении чуть темнее */
+}
+
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    position: fixed; /* низ сайта */
+    bottom: 0;
+    width: 100%;
+}
+
+/* очистка потока (клиарфикс) */
+.clearfix {
+    clear: both;
+}
